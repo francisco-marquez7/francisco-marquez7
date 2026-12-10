@@ -14,7 +14,4 @@ Desarrollador full stack con perfil híbrido de **backend, DevOps y QA**, de Sev
 **DevOps y calidad:** Azure DevOps, Docker, Kubernetes, Helm, GitHub Actions, Playwright, xUnit
 **IA:** integración de LLMs, servidores MCP, agentes
 
-## Ahora mismo
-Construyendo **Radar Junior**, una aplicación en Java + Spring Boot y Angular para organizar la búsqueda de empleo tech con ayuda de IA.
-
 📫 [LinkedIn](https://www.linkedin.com/in/francisco-marquez-vecina-7a2632350) · frmarvec@gmail.com
