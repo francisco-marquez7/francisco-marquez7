@@ -8,10 +8,10 @@ Desarrollador full stack con perfil híbrido de **backend, DevOps y QA**, de Sev
 - **Rewoox** (prácticas, 2025): desarrollo web en PHP, accesibilidad y API REST.
 
 ## Tecnologías
-**Backend:** C#, .NET, Java, Spring Boot, Node.js, Python
-**Frontend y móvil:** Angular, React, React Native, TypeScript
-**Datos:** SQL Server, PostgreSQL, Firebase
-**DevOps y calidad:** Azure DevOps, Docker, Kubernetes, Helm, GitHub Actions, Playwright, xUnit
-**IA:** integración de LLMs, servidores MCP, agentes
+- **Backend:** C#, .NET, Java, Spring Boot, Node.js, Python
+- **Frontend y móvil:** Angular, React, React Native, TypeScript
+- **Datos:** SQL Server, PostgreSQL, Firebase
+- **DevOps y calidad:** Azure DevOps, Docker, Kubernetes, Helm, GitHub Actions, Playwright, xUnit
+- **IA:** integración de LLMs, servidores MCP, agentes
 
 📫 [LinkedIn](https://www.linkedin.com/in/francisco-marquez-vecina-7a2632350) · frmarvec@gmail.com
