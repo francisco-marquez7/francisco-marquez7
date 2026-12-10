@@ -14,4 +14,4 @@ Desarrollador full stack con perfil híbrido de **backend, DevOps y QA**, de Sev
 - **DevOps y calidad:** Azure DevOps, Docker, Kubernetes, Helm, GitHub Actions, Playwright, xUnit
 - **IA:** integración de LLMs, servidores MCP, agentes
 
-📫 [LinkedIn](https://www.linkedin.com/in/francisco-marquez-vecina-7a2632350) · frmarvec@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/francisco-marquez-dev) · frmarvec@gmail.com
